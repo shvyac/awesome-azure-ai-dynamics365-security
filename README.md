@@ -6,9 +6,9 @@ Microsoft Azure AI、Dynamics 365、Power Platform、Identity、Security に関�
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> ⭐ badges show live GitHub star counts (via shields.io); release badges show the date of the latest GitHub release (YYYY/MM/DD, as of the last refresh); last-commit badges show live commit activity (via shields.io).
+> Badges show GitHub stats — ⭐ stars, latest release date (YYYY/MM/DD) and last commit — refreshed daily by [shvyac/b](https://github.com/shvyac/b).
 >
-> ⭐ バッジは GitHub のスター数をリアルタイム表示します(shields.io)。release バッジは GitHub の最新リリース日(YYYY/MM/DD、最終更新時点)を示します。last commit バッジは最新コミット日をリアルタイム表示します(shields.io)。
+> バッジは GitHub の統計(⭐ スター数・最新リリース日 YYYY/MM/DD・最終コミット)を示し、[shvyac/b](https://github.com/shvyac/b) が毎日更新します。
 
 ## 目次 / Table of Contents
 
@@ -40,12 +40,12 @@ Azure 上で AI、生成 AI、機械学習を活用するための公式情報�
 ### GitHub / Samples
 
 - [Azure-Samples](https://github.com/Azure-Samples) — Azure の公式サンプル集
-- [azure-ai-docs](https://github.com/MicrosoftDocs/azure-ai-docs) ![GitHub stars](https://img.shields.io/github/stars/MicrosoftDocs/azure-ai-docs?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/MicrosoftDocs/azure-ai-docs?style=flat) — Azure AI ドキュメント
-- [azureml-examples](https://github.com/Azure/azureml-examples) ![GitHub stars](https://img.shields.io/github/stars/Azure/azureml-examples?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/Azure/azureml-examples?style=flat) — Azure Machine Learning サンプル
-- [foundry-samples](https://github.com/microsoft-foundry/foundry-samples) ![GitHub stars](https://img.shields.io/github/stars/microsoft-foundry/foundry-samples?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/microsoft-foundry/foundry-samples?style=flat) — Microsoft Foundry サンプル
-- [Azure-Samples/openai](https://github.com/Azure-Samples/openai) ![GitHub stars](https://img.shields.io/github/stars/Azure-Samples/openai?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/Azure-Samples/openai?style=flat) — Azure OpenAI サンプル
-- [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) ![GitHub stars](https://img.shields.io/github/stars/microsoft/agent-framework?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F18-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/microsoft/agent-framework?style=flat) — Semantic Kernel と AutoGen の後継となる .NET / Python 向けオープンソースのエージェント開発フレームワーク（2026 年 4 月に 1.0 GA、Python 1.29 まで更新。マルチエージェントのワークフローや MCP に対応）
-- [azure-skills](https://github.com/microsoft/azure-skills) ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/microsoft/azure-skills?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F18-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/microsoft/azure-skills?style=flat) — Azure の各シナリオ向けスキルと MCP サーバー設定を提供する公式エージェントプラグイン
+- [azure-ai-docs](https://github.com/MicrosoftDocs/azure-ai-docs) ![](https://shvyac.github.io/b/MicrosoftDocs/azure-ai-docs.svg) — Azure AI ドキュメント
+- [azureml-examples](https://github.com/Azure/azureml-examples) ![](https://shvyac.github.io/b/Azure/azureml-examples.svg) — Azure Machine Learning サンプル
+- [foundry-samples](https://github.com/microsoft-foundry/foundry-samples) ![](https://shvyac.github.io/b/microsoft-foundry/foundry-samples.svg) — Microsoft Foundry サンプル
+- [Azure-Samples/openai](https://github.com/Azure-Samples/openai) ![](https://shvyac.github.io/b/Azure-Samples/openai.svg) — Azure OpenAI サンプル
+- [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) ![](https://shvyac.github.io/b/microsoft/agent-framework.svg) — Semantic Kernel と AutoGen の後継となる .NET / Python 向けオープンソースのエージェント開発フレームワーク（2026 年 4 月に 1.0 GA、Python 1.29 まで更新。マルチエージェントのワークフローや MCP に対応）
+- [azure-skills](https://github.com/microsoft/azure-skills) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/microsoft/azure-skills.svg) — Azure の各シナリオ向けスキルと MCP サーバー設定を提供する公式エージェントプラグイン
 
 ## Dynamics 365 / Power Platform
 
@@ -66,12 +66,12 @@ Azure 上で AI、生成 AI、機械学習を活用するための公式情報�
 
 ### GitHub / Samples
 
-- [dynamics-365-customer-engagement](https://github.com/MicrosoftDocs/dynamics-365-customer-engagement) ![GitHub stars](https://img.shields.io/github/stars/MicrosoftDocs/dynamics-365-customer-engagement?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/MicrosoftDocs/dynamics-365-customer-engagement?style=flat) — Dynamics 365 Customer Engagement ドキュメント
-- [power-platform](https://github.com/MicrosoftDocs/power-platform) ![GitHub stars](https://img.shields.io/github/stars/MicrosoftDocs/power-platform?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/MicrosoftDocs/power-platform?style=flat) — Power Platform ドキュメント
-- [PowerPlatformConnectors](https://github.com/microsoft/PowerPlatformConnectors) ![GitHub stars](https://img.shields.io/github/stars/microsoft/PowerPlatformConnectors?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/microsoft/PowerPlatformConnectors?style=flat) — コネクタ定義とサンプル
-- [powerapps-docs](https://github.com/MicrosoftDocs/powerapps-docs) ![GitHub stars](https://img.shields.io/github/stars/MicrosoftDocs/powerapps-docs?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/MicrosoftDocs/powerapps-docs?style=flat) — Power Apps ドキュメント
-- [powerautomate-docs](https://github.com/MicrosoftDocs/power-automate-docs) ![GitHub stars](https://img.shields.io/github/stars/MicrosoftDocs/power-automate-docs?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/MicrosoftDocs/power-automate-docs?style=flat) — Power Automate ドキュメント
-- [Dataverse-skills](https://github.com/microsoft/Dataverse-skills) ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/microsoft/Dataverse-skills?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F01-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/microsoft/Dataverse-skills?style=flat) — Dataverse MCP サーバー・CLI・Python SDK・PAC CLI をまとめた、AI コーディングエージェント向けスキル集
+- [dynamics-365-customer-engagement](https://github.com/MicrosoftDocs/dynamics-365-customer-engagement) ![](https://shvyac.github.io/b/MicrosoftDocs/dynamics-365-customer-engagement.svg) — Dynamics 365 Customer Engagement ドキュメント
+- [power-platform](https://github.com/MicrosoftDocs/power-platform) ![](https://shvyac.github.io/b/MicrosoftDocs/power-platform.svg) — Power Platform ドキュメント
+- [PowerPlatformConnectors](https://github.com/microsoft/PowerPlatformConnectors) ![](https://shvyac.github.io/b/microsoft/PowerPlatformConnectors.svg) — コネクタ定義とサンプル
+- [powerapps-docs](https://github.com/MicrosoftDocs/powerapps-docs) ![](https://shvyac.github.io/b/MicrosoftDocs/powerapps-docs.svg) — Power Apps ドキュメント
+- [powerautomate-docs](https://github.com/MicrosoftDocs/power-automate-docs) ![](https://shvyac.github.io/b/MicrosoftDocs/power-automate-docs.svg) — Power Automate ドキュメント
+- [Dataverse-skills](https://github.com/microsoft/Dataverse-skills) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/microsoft/Dataverse-skills.svg) — Dataverse MCP サーバー・CLI・Python SDK・PAC CLI をまとめた、AI コーディングエージェント向けスキル集
 
 ## Security / Identity / Governance
 
@@ -93,25 +93,25 @@ AI と業務データを安全に扱うための、認証、認可、脅威対�
 
 ### GitHub / Tools
 
-- [entra-docs](https://github.com/MicrosoftDocs/entra-docs) ![GitHub stars](https://img.shields.io/github/stars/MicrosoftDocs/entra-docs?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/MicrosoftDocs/entra-docs?style=flat) — Microsoft Entra ドキュメント
+- [entra-docs](https://github.com/MicrosoftDocs/entra-docs) ![](https://shvyac.github.io/b/MicrosoftDocs/entra-docs.svg) — Microsoft Entra ドキュメント
 - [Threat Modeling Tool](https://learn.microsoft.com/ja-jp/azure/security/develop/threat-modeling-tool) — 脅威モデリングツール
-- [azure-policy](https://github.com/Azure/azure-policy) ![GitHub stars](https://img.shields.io/github/stars/Azure/azure-policy?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/Azure/azure-policy?style=flat) — Azure Policy のサンプル
-- [Microsoft-Defender-for-Cloud](https://github.com/Azure/Microsoft-Defender-for-Cloud) ![GitHub stars](https://img.shields.io/github/stars/Azure/Microsoft-Defender-for-Cloud?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/Azure/Microsoft-Defender-for-Cloud?style=flat) — Defender for Cloud のポリシー・ワークブック・自動化サンプル
+- [azure-policy](https://github.com/Azure/azure-policy) ![](https://shvyac.github.io/b/Azure/azure-policy.svg) — Azure Policy のサンプル
+- [Microsoft-Defender-for-Cloud](https://github.com/Azure/Microsoft-Defender-for-Cloud) ![](https://shvyac.github.io/b/Azure/Microsoft-Defender-for-Cloud.svg) — Defender for Cloud のポリシー・ワークブック・自動化サンプル
 
 ## SDK / Samples / Tools
 
-- [Azure SDK for .NET](https://github.com/Azure/azure-sdk-for-net) ![GitHub stars](https://img.shields.io/github/stars/Azure/azure-sdk-for-net?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F24-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/Azure/azure-sdk-for-net?style=flat) — .NET SDK
-- [Azure SDK for Python](https://github.com/Azure/azure-sdk-for-python) ![GitHub stars](https://img.shields.io/github/stars/Azure/azure-sdk-for-python?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F24-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/Azure/azure-sdk-for-python?style=flat) — Python SDK
-- [Azure SDK for JavaScript](https://github.com/Azure/azure-sdk-for-js) ![GitHub stars](https://img.shields.io/github/stars/Azure/azure-sdk-for-js?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F23-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/Azure/azure-sdk-for-js?style=flat) — JavaScript / TypeScript SDK
-- [Azure SDK for Java](https://github.com/Azure/azure-sdk-for-java) ![GitHub stars](https://img.shields.io/github/stars/Azure/azure-sdk-for-java?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F24-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/Azure/azure-sdk-for-java?style=flat) — Java SDK
-- [Azure SDK for Go](https://github.com/Azure/azure-sdk-for-go) ![GitHub stars](https://img.shields.io/github/stars/Azure/azure-sdk-for-go?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F24-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/Azure/azure-sdk-for-go?style=flat) — Go SDK
-- [Azure Quickstart Templates](https://github.com/Azure/azure-quickstart-templates) ![GitHub stars](https://img.shields.io/github/stars/Azure/azure-quickstart-templates?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2019%2F10%2F31-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/Azure/azure-quickstart-templates?style=flat) — ARM テンプレート
-- [Azure Verified Modules](https://github.com/Azure/Azure-Verified-Modules) ![GitHub stars](https://img.shields.io/github/stars/Azure/Azure-Verified-Modules?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/Azure/Azure-Verified-Modules?style=flat) — Bicep / Terraform の公式 IaC モジュール
-- [Bicep](https://github.com/Azure/bicep) ![GitHub stars](https://img.shields.io/github/stars/Azure/bicep?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F15-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/Azure/bicep?style=flat) — Azure リソースをコードで管理する IaC ツール
-- [Azure CLI](https://github.com/Azure/azure-cli) ![GitHub stars](https://img.shields.io/github/stars/Azure/azure-cli?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F07-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/Azure/azure-cli?style=flat) — Azure コマンドラインツール
-- [Azure Functions Templates](https://github.com/Azure/azure-functions-templates) ![GitHub stars](https://img.shields.io/github/stars/Azure/azure-functions-templates?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2024%2F08%2F27-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/Azure/azure-functions-templates?style=flat) — サーバーレス関数テンプレート
-- [azure-dev (azd)](https://github.com/Azure/azure-dev) ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/Azure/azure-dev?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F24-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/Azure/azure-dev?style=flat) — AI アプリのビルド・デプロイ・監視を扱う Azure Developer CLI(Foundry 向け azd ai 拡張を含む)
-- [azure-devops-mcp](https://github.com/microsoft/azure-devops-mcp) ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/microsoft/azure-devops-mcp?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F26-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/microsoft/azure-devops-mcp?style=flat) — Azure DevOps をエージェントから操作する公式 MCP サーバー
+- [Azure SDK for .NET](https://github.com/Azure/azure-sdk-for-net) ![](https://shvyac.github.io/b/Azure/azure-sdk-for-net.svg) — .NET SDK
+- [Azure SDK for Python](https://github.com/Azure/azure-sdk-for-python) ![](https://shvyac.github.io/b/Azure/azure-sdk-for-python.svg) — Python SDK
+- [Azure SDK for JavaScript](https://github.com/Azure/azure-sdk-for-js) ![](https://shvyac.github.io/b/Azure/azure-sdk-for-js.svg) — JavaScript / TypeScript SDK
+- [Azure SDK for Java](https://github.com/Azure/azure-sdk-for-java) ![](https://shvyac.github.io/b/Azure/azure-sdk-for-java.svg) — Java SDK
+- [Azure SDK for Go](https://github.com/Azure/azure-sdk-for-go) ![](https://shvyac.github.io/b/Azure/azure-sdk-for-go.svg) — Go SDK
+- [Azure Quickstart Templates](https://github.com/Azure/azure-quickstart-templates) ![](https://shvyac.github.io/b/Azure/azure-quickstart-templates.svg) — ARM テンプレート
+- [Azure Verified Modules](https://github.com/Azure/Azure-Verified-Modules) ![](https://shvyac.github.io/b/Azure/Azure-Verified-Modules.svg) — Bicep / Terraform の公式 IaC モジュール
+- [Bicep](https://github.com/Azure/bicep) ![](https://shvyac.github.io/b/Azure/bicep.svg) — Azure リソースをコードで管理する IaC ツール
+- [Azure CLI](https://github.com/Azure/azure-cli) ![](https://shvyac.github.io/b/Azure/azure-cli.svg) — Azure コマンドラインツール
+- [Azure Functions Templates](https://github.com/Azure/azure-functions-templates) ![](https://shvyac.github.io/b/Azure/azure-functions-templates.svg) — サーバーレス関数テンプレート
+- [azure-dev (azd)](https://github.com/Azure/azure-dev) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/Azure/azure-dev.svg) — AI アプリのビルド・デプロイ・監視を扱う Azure Developer CLI(Foundry 向け azd ai 拡張を含む)
+- [azure-devops-mcp](https://github.com/microsoft/azure-devops-mcp) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/microsoft/azure-devops-mcp.svg) — Azure DevOps をエージェントから操作する公式 MCP サーバー
 
 ## Architecture / Cloud Adoption
 
@@ -195,32 +195,32 @@ Issue や Pull Request では、追加理由と対象カテゴリを記載して
 
 All curated lists maintained by [shvyac](https://github.com/shvyac):
 
-- [awesome-ai-dev-tools](https://github.com/shvyac/awesome-ai-dev-tools) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-ai-dev-tools?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-ai-dev-tools?style=flat&label=%F0%9F%8D%B4)
-- [awesome-AI-Powered-Executive-Dashboards](https://github.com/shvyac/awesome-AI-Powered-Executive-Dashboards) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-AI-Powered-Executive-Dashboards?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-AI-Powered-Executive-Dashboards?style=flat&label=%F0%9F%8D%B4)
-- [awesome-ai-tool-for-mechanical-engineering](https://github.com/shvyac/awesome-ai-tool-for-mechanical-engineering) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-ai-tool-for-mechanical-engineering?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-ai-tool-for-mechanical-engineering?style=flat&label=%F0%9F%8D%B4)
-- [awesome-audio-softwares](https://github.com/shvyac/awesome-audio-softwares) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-audio-softwares?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-audio-softwares?style=flat&label=%F0%9F%8D%B4)
-- [awesome-automotive-cae](https://github.com/shvyac/awesome-automotive-cae) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-automotive-cae?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-automotive-cae?style=flat&label=%F0%9F%8D%B4)
-- [awesome-automotive-todo-mcp](https://github.com/shvyac/awesome-automotive-todo-mcp) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-automotive-todo-mcp?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-automotive-todo-mcp?style=flat&label=%F0%9F%8D%B4)
-- [awesome-azure-ai-dynamics365-security](https://github.com/shvyac/awesome-azure-ai-dynamics365-security) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-azure-ai-dynamics365-security?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-azure-ai-dynamics365-security?style=flat&label=%F0%9F%8D%B4)
-- [awesome-ballroom-dance](https://github.com/shvyac/awesome-ballroom-dance) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-ballroom-dance?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-ballroom-dance?style=flat&label=%F0%9F%8D%B4)
-- [awesome-cad-cae](https://github.com/shvyac/awesome-cad-cae) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-cad-cae?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-cad-cae?style=flat&label=%F0%9F%8D%B4)
-- [awesome-cms-ai](https://github.com/shvyac/awesome-cms-ai) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-cms-ai?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-cms-ai?style=flat&label=%F0%9F%8D%B4)
-- [awesome-dashboards-visualization](https://github.com/shvyac/awesome-dashboards-visualization) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-dashboards-visualization?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-dashboards-visualization?style=flat&label=%F0%9F%8D%B4)
-- [awesome-ghost-artists](https://github.com/shvyac/awesome-ghost-artists) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-ghost-artists?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-ghost-artists?style=flat&label=%F0%9F%8D%B4)
-- [awesome-hamradio](https://github.com/shvyac/awesome-hamradio) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-hamradio?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-hamradio?style=flat&label=%F0%9F%8D%B4)
-- [awesome-hpc](https://github.com/shvyac/awesome-hpc) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-hpc?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-hpc?style=flat&label=%F0%9F%8D%B4)
-- [awesome-iso27001-isms-tools](https://github.com/shvyac/awesome-iso27001-isms-tools) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-iso27001-isms-tools?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-iso27001-isms-tools?style=flat&label=%F0%9F%8D%B4)
-- [awesome-local-llm](https://github.com/shvyac/awesome-local-llm) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-local-llm?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-local-llm?style=flat&label=%F0%9F%8D%B4)
-- [awesome-m5stack-arduino](https://github.com/shvyac/awesome-m5stack-arduino) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-m5stack-arduino?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-m5stack-arduino?style=flat&label=%F0%9F%8D%B4)
-- [awesome-map-gis](https://github.com/shvyac/awesome-map-gis) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-map-gis?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-map-gis?style=flat&label=%F0%9F%8D%B4)
-- [awesome-mcp-ai](https://github.com/shvyac/awesome-mcp-ai) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-mcp-ai?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-mcp-ai?style=flat&label=%F0%9F%8D%B4)
-- [awesome-meshless-cae](https://github.com/shvyac/awesome-meshless-cae) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-meshless-cae?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-meshless-cae?style=flat&label=%F0%9F%8D%B4)
-- [awesome-online-services](https://github.com/shvyac/awesome-online-services) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-online-services?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-online-services?style=flat&label=%F0%9F%8D%B4)
-- [awesome-open-source-solvers](https://github.com/shvyac/awesome-open-source-solvers) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-open-source-solvers?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-open-source-solvers?style=flat&label=%F0%9F%8D%B4)
-- [awesome-osint-ai](https://github.com/shvyac/awesome-osint-ai) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-osint-ai?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-osint-ai?style=flat&label=%F0%9F%8D%B4)
-- [awesome-physical-ai-kaizen](https://github.com/shvyac/awesome-physical-ai-kaizen) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-physical-ai-kaizen?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-physical-ai-kaizen?style=flat&label=%F0%9F%8D%B4)
-- [awesome-quantum](https://github.com/shvyac/awesome-quantum) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-quantum?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-quantum?style=flat&label=%F0%9F%8D%B4)
-- [awesome-redmine-ai](https://github.com/shvyac/awesome-redmine-ai) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-redmine-ai?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-redmine-ai?style=flat&label=%F0%9F%8D%B4)
-- [awesome-requirements-system-ai](https://github.com/shvyac/awesome-requirements-system-ai) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-requirements-system-ai?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-requirements-system-ai?style=flat&label=%F0%9F%8D%B4)
-- [awesome-trading-stock](https://github.com/shvyac/awesome-trading-stock) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-trading-stock?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-trading-stock?style=flat&label=%F0%9F%8D%B4)
-- [awesome-web-app-design](https://github.com/shvyac/awesome-web-app-design) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-web-app-design?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-web-app-design?style=flat&label=%F0%9F%8D%B4)
+- [awesome-ai-dev-tools](https://github.com/shvyac/awesome-ai-dev-tools) ![](https://shvyac.github.io/b/_/awesome-ai-dev-tools.svg)
+- [awesome-AI-Powered-Executive-Dashboards](https://github.com/shvyac/awesome-AI-Powered-Executive-Dashboards) ![](https://shvyac.github.io/b/_/awesome-AI-Powered-Executive-Dashboards.svg)
+- [awesome-ai-tool-for-mechanical-engineering](https://github.com/shvyac/awesome-ai-tool-for-mechanical-engineering) ![](https://shvyac.github.io/b/_/awesome-ai-tool-for-mechanical-engineering.svg)
+- [awesome-audio-softwares](https://github.com/shvyac/awesome-audio-softwares) ![](https://shvyac.github.io/b/_/awesome-audio-softwares.svg)
+- [awesome-automotive-cae](https://github.com/shvyac/awesome-automotive-cae) ![](https://shvyac.github.io/b/_/awesome-automotive-cae.svg)
+- [awesome-automotive-todo-mcp](https://github.com/shvyac/awesome-automotive-todo-mcp) ![](https://shvyac.github.io/b/_/awesome-automotive-todo-mcp.svg)
+- [awesome-azure-ai-dynamics365-security](https://github.com/shvyac/awesome-azure-ai-dynamics365-security) ![](https://shvyac.github.io/b/_/awesome-azure-ai-dynamics365-security.svg)
+- [awesome-ballroom-dance](https://github.com/shvyac/awesome-ballroom-dance) ![](https://shvyac.github.io/b/_/awesome-ballroom-dance.svg)
+- [awesome-cad-cae](https://github.com/shvyac/awesome-cad-cae) ![](https://shvyac.github.io/b/_/awesome-cad-cae.svg)
+- [awesome-cms-ai](https://github.com/shvyac/awesome-cms-ai) ![](https://shvyac.github.io/b/_/awesome-cms-ai.svg)
+- [awesome-dashboards-visualization](https://github.com/shvyac/awesome-dashboards-visualization) ![](https://shvyac.github.io/b/_/awesome-dashboards-visualization.svg)
+- [awesome-ghost-artists](https://github.com/shvyac/awesome-ghost-artists) ![](https://shvyac.github.io/b/_/awesome-ghost-artists.svg)
+- [awesome-hamradio](https://github.com/shvyac/awesome-hamradio) ![](https://shvyac.github.io/b/_/awesome-hamradio.svg)
+- [awesome-hpc](https://github.com/shvyac/awesome-hpc) ![](https://shvyac.github.io/b/_/awesome-hpc.svg)
+- [awesome-iso27001-isms-tools](https://github.com/shvyac/awesome-iso27001-isms-tools) ![](https://shvyac.github.io/b/_/awesome-iso27001-isms-tools.svg)
+- [awesome-local-llm](https://github.com/shvyac/awesome-local-llm) ![](https://shvyac.github.io/b/_/awesome-local-llm.svg)
+- [awesome-m5stack-arduino](https://github.com/shvyac/awesome-m5stack-arduino) ![](https://shvyac.github.io/b/_/awesome-m5stack-arduino.svg)
+- [awesome-map-gis](https://github.com/shvyac/awesome-map-gis) ![](https://shvyac.github.io/b/_/awesome-map-gis.svg)
+- [awesome-mcp-ai](https://github.com/shvyac/awesome-mcp-ai) ![](https://shvyac.github.io/b/_/awesome-mcp-ai.svg)
+- [awesome-meshless-cae](https://github.com/shvyac/awesome-meshless-cae) ![](https://shvyac.github.io/b/_/awesome-meshless-cae.svg)
+- [awesome-online-services](https://github.com/shvyac/awesome-online-services) ![](https://shvyac.github.io/b/_/awesome-online-services.svg)
+- [awesome-open-source-solvers](https://github.com/shvyac/awesome-open-source-solvers) ![](https://shvyac.github.io/b/_/awesome-open-source-solvers.svg)
+- [awesome-osint-ai](https://github.com/shvyac/awesome-osint-ai) ![](https://shvyac.github.io/b/_/awesome-osint-ai.svg)
+- [awesome-physical-ai-kaizen](https://github.com/shvyac/awesome-physical-ai-kaizen) ![](https://shvyac.github.io/b/_/awesome-physical-ai-kaizen.svg)
+- [awesome-quantum](https://github.com/shvyac/awesome-quantum) ![](https://shvyac.github.io/b/_/awesome-quantum.svg)
+- [awesome-redmine-ai](https://github.com/shvyac/awesome-redmine-ai) ![](https://shvyac.github.io/b/_/awesome-redmine-ai.svg)
+- [awesome-requirements-system-ai](https://github.com/shvyac/awesome-requirements-system-ai) ![](https://shvyac.github.io/b/_/awesome-requirements-system-ai.svg)
+- [awesome-trading-stock](https://github.com/shvyac/awesome-trading-stock) ![](https://shvyac.github.io/b/_/awesome-trading-stock.svg)
+- [awesome-web-app-design](https://github.com/shvyac/awesome-web-app-design) ![](https://shvyac.github.io/b/_/awesome-web-app-design.svg)
