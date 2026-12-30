@@ -1,102 +1,94 @@
 # Awesome Azure AI / Dynamics 365 / Security
 
-Microsoft Azure AI、Dynamics 365、Power Platform、Identity、Security に関する、日本語を中心とした学習・実務リソース集です。
+[日本語版はこちら / Japanese](README.ja.md)
 
-> A Japanese-first curated list of learning and practical resources for Microsoft Azure AI, Dynamics 365, Power Platform, Identity, and Security.
+A curated list of learning and practical resources for Microsoft Azure AI, Dynamics 365, Power Platform, Identity, and Security.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > Badges show GitHub stats — ⭐ stars, latest release date (YYYY/MM/DD) and last commit — refreshed daily by [shvyac/b](https://github.com/shvyac/b).
->
-> バッジは GitHub の統計(⭐ スター数・最新リリース日 YYYY/MM/DD・最終コミット)を示し、[shvyac/b](https://github.com/shvyac/b) が毎日更新します。
 
-## 目次 / Table of Contents
+## Contents
 
 - [Azure AI / OpenAI / Machine Learning](#azure-ai--openai--machine-learning)
 - [Dynamics 365 / Power Platform](#dynamics-365--power-platform)
 - [Security / Identity / Governance](#security--identity--governance)
 - [SDK / Samples / Tools](#sdk--samples--tools)
 - [Architecture / Cloud Adoption](#architecture--cloud-adoption)
-- [学習リソース / Learning Resources](#学習リソース--learning-resources)
-- [日本語コミュニティ / Japanese Communities](#日本語コミュニティ--japanese-communities)
-- [実務チェックリスト / Production Checklist](#実務チェックリスト--production-checklist)
+- [Learning Resources](#learning-resources)
+- [Japanese Communities](#japanese-communities)
+- [Production Checklist](#production-checklist)
 - [Contributing](#contributing)
 - [shvyac's awesome lists](#shvyacs-awesome-lists)
 
 ## Azure AI / OpenAI / Machine Learning
 
-Azure 上で AI、生成 AI、機械学習を活用するための公式情報です。
+Official resources for AI, generative AI, and machine learning on Azure.
 
-> Official resources for AI, generative AI, and machine learning on Azure.
+### Official Documentation
 
-### 公式ドキュメント / Official Documentation
-
-- [Microsoft Foundry](https://learn.microsoft.com/ja-jp/azure/foundry/) — AI アプリ・エージェントの開発・評価・運用（旧 Azure AI Foundry / Azure AI サービス / Azure OpenAI のドキュメントを統合）
-- [Azure Machine Learning](https://learn.microsoft.com/ja-jp/azure/machine-learning/) — 機械学習モデルの開発と運用
-- [Foundry Local](https://learn.microsoft.com/ja-jp/azure/foundry-local/) — Windows・macOS・Linux の端末上でモデルを実行するオンデバイス AI ランタイム（OpenAI 互換 API、2026 年 4 月 GA）
-- [Azure AI Search](https://learn.microsoft.com/ja-jp/azure/search/) — 検索拡張生成（RAG）で利用できる検索サービス
-- [Responsible AI](https://learn.microsoft.com/ja-jp/azure/ai-foundry/responsible-use-of-ai-overview) — Microsoft Foundry における責任ある AI
+- [Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry/) — Building, evaluating, and operating AI apps and agents (consolidates the former Azure AI Foundry, Azure AI services, and Azure OpenAI documentation)
+- [Azure Machine Learning](https://learn.microsoft.com/en-us/azure/machine-learning/) — Developing and operating machine learning models
+- [Foundry Local](https://learn.microsoft.com/en-us/azure/foundry-local/) — On-device AI runtime for running models locally on Windows, macOS, and Linux (OpenAI-compatible API; generally available since April 2026)
+- [Azure AI Search](https://learn.microsoft.com/en-us/azure/search/) — Search service that can be used for retrieval-augmented generation (RAG)
+- [Responsible AI](https://learn.microsoft.com/en-us/azure/foundry/responsible-use-of-ai-overview) — Responsible AI in Microsoft Foundry
 
 ### GitHub / Samples
 
-- [Azure-Samples](https://github.com/Azure-Samples) — Azure の公式サンプル集
-- [azure-ai-docs](https://github.com/MicrosoftDocs/azure-ai-docs) ![](https://shvyac.github.io/b/MicrosoftDocs/azure-ai-docs.svg) — Azure AI ドキュメント
-- [azureml-examples](https://github.com/Azure/azureml-examples) ![](https://shvyac.github.io/b/Azure/azureml-examples.svg) — Azure Machine Learning サンプル
-- [foundry-samples](https://github.com/microsoft-foundry/foundry-samples) ![](https://shvyac.github.io/b/microsoft-foundry/foundry-samples.svg) — Microsoft Foundry サンプル
-- [Azure-Samples/openai](https://github.com/Azure-Samples/openai) ![](https://shvyac.github.io/b/Azure-Samples/openai.svg) — Azure OpenAI サンプル
-- [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) ![](https://shvyac.github.io/b/microsoft/agent-framework.svg) — Semantic Kernel と AutoGen の後継となる .NET / Python 向けオープンソースのエージェント開発フレームワーク（2026 年 4 月に 1.0 GA、Python 1.29 まで更新。マルチエージェントのワークフローや MCP に対応）
-- [azure-skills](https://github.com/microsoft/azure-skills) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/microsoft/azure-skills.svg) — Azure の各シナリオ向けスキルと MCP サーバー設定を提供する公式エージェントプラグイン
+- [Azure-Samples](https://github.com/Azure-Samples) — Official collection of Azure samples
+- [azure-ai-docs](https://github.com/MicrosoftDocs/azure-ai-docs) ![](https://shvyac.github.io/b/MicrosoftDocs/azure-ai-docs.svg) — Azure AI documentation
+- [azureml-examples](https://github.com/Azure/azureml-examples) ![](https://shvyac.github.io/b/Azure/azureml-examples.svg) — Azure Machine Learning samples
+- [foundry-samples](https://github.com/microsoft-foundry/foundry-samples) ![](https://shvyac.github.io/b/microsoft-foundry/foundry-samples.svg) — Microsoft Foundry samples
+- [Azure-Samples/openai](https://github.com/Azure-Samples/openai) ![](https://shvyac.github.io/b/Azure-Samples/openai.svg) — Azure OpenAI samples
+- [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) ![](https://shvyac.github.io/b/microsoft/agent-framework.svg) — Open-source agent development framework for .NET and Python, succeeding Semantic Kernel and AutoGen (1.0 generally available in April 2026; Python releases up to 1.29; supports multi-agent workflows and MCP)
+- [azure-skills](https://github.com/microsoft/azure-skills) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/microsoft/azure-skills.svg) — Official agent plugin providing skills for various Azure scenarios and MCP server configurations
 
 ## Dynamics 365 / Power Platform
 
-業務アプリケーション、Dataverse、ローコード開発、業務自動化に関するリソースです。
+Resources for business applications, Dataverse, low-code development, and automation.
 
-> Resources for business applications, Dataverse, low-code development, and automation.
+### Official Documentation
 
-### 公式ドキュメント / Official Documentation
-
-- [Dynamics 365](https://learn.microsoft.com/ja-jp/dynamics365/) — Dynamics 365 製品ドキュメント
-- [Power Platform](https://learn.microsoft.com/ja-jp/power-platform/) — Power Platform の概要
-- [Dataverse](https://learn.microsoft.com/ja-jp/power-apps/maker/data-platform/) — データモデル、テーブル、環境の管理
-- [Power Apps](https://learn.microsoft.com/ja-jp/power-apps/) — アプリ開発と管理
-- [Power Automate](https://learn.microsoft.com/ja-jp/power-automate/) — ワークフローと業務自動化
-- [Power BI](https://learn.microsoft.com/ja-jp/power-bi/) — データ分析と可視化
-- [Copilot Studio](https://learn.microsoft.com/ja-jp/microsoft-copilot-studio/) — AI エージェントの構築
-- [Dataverse MCP サーバー](https://learn.microsoft.com/ja-jp/power-apps/maker/data-platform/data-platform-mcp) — Copilot Studio、GitHub Copilot、Claude などの MCP クライアントから Dataverse のテーブルやデータを操作する
+- [Dynamics 365](https://learn.microsoft.com/en-us/dynamics365/) — Dynamics 365 product documentation
+- [Power Platform](https://learn.microsoft.com/en-us/power-platform/) — Overview of Power Platform
+- [Dataverse](https://learn.microsoft.com/en-us/power-apps/maker/data-platform/) — Managing data models, tables, and environments
+- [Power Apps](https://learn.microsoft.com/en-us/power-apps/) — App development and administration
+- [Power Automate](https://learn.microsoft.com/en-us/power-automate/) — Workflows and business automation
+- [Power BI](https://learn.microsoft.com/en-us/power-bi/) — Data analysis and visualization
+- [Copilot Studio](https://learn.microsoft.com/en-us/microsoft-copilot-studio/) — Building AI agents
+- [Dataverse MCP Server](https://learn.microsoft.com/en-us/power-apps/maker/data-platform/data-platform-mcp) — Working with Dataverse tables and data from MCP clients such as Copilot Studio, GitHub Copilot, and Claude
 
 ### GitHub / Samples
 
-- [dynamics-365-customer-engagement](https://github.com/MicrosoftDocs/dynamics-365-customer-engagement) ![](https://shvyac.github.io/b/MicrosoftDocs/dynamics-365-customer-engagement.svg) — Dynamics 365 Customer Engagement ドキュメント
-- [power-platform](https://github.com/MicrosoftDocs/power-platform) ![](https://shvyac.github.io/b/MicrosoftDocs/power-platform.svg) — Power Platform ドキュメント
-- [PowerPlatformConnectors](https://github.com/microsoft/PowerPlatformConnectors) ![](https://shvyac.github.io/b/microsoft/PowerPlatformConnectors.svg) — コネクタ定義とサンプル
-- [powerapps-docs](https://github.com/MicrosoftDocs/powerapps-docs) ![](https://shvyac.github.io/b/MicrosoftDocs/powerapps-docs.svg) — Power Apps ドキュメント
-- [powerautomate-docs](https://github.com/MicrosoftDocs/power-automate-docs) ![](https://shvyac.github.io/b/MicrosoftDocs/power-automate-docs.svg) — Power Automate ドキュメント
-- [Dataverse-skills](https://github.com/microsoft/Dataverse-skills) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/microsoft/Dataverse-skills.svg) — Dataverse MCP サーバー・CLI・Python SDK・PAC CLI をまとめた、AI コーディングエージェント向けスキル集
+- [dynamics-365-customer-engagement](https://github.com/MicrosoftDocs/dynamics-365-customer-engagement) ![](https://shvyac.github.io/b/MicrosoftDocs/dynamics-365-customer-engagement.svg) — Dynamics 365 Customer Engagement documentation
+- [power-platform](https://github.com/MicrosoftDocs/power-platform) ![](https://shvyac.github.io/b/MicrosoftDocs/power-platform.svg) — Power Platform documentation
+- [PowerPlatformConnectors](https://github.com/microsoft/PowerPlatformConnectors) ![](https://shvyac.github.io/b/microsoft/PowerPlatformConnectors.svg) — Connector definitions and samples
+- [powerapps-docs](https://github.com/MicrosoftDocs/powerapps-docs) ![](https://shvyac.github.io/b/MicrosoftDocs/powerapps-docs.svg) — Power Apps documentation
+- [powerautomate-docs](https://github.com/MicrosoftDocs/power-automate-docs) ![](https://shvyac.github.io/b/MicrosoftDocs/power-automate-docs.svg) — Power Automate documentation
+- [Dataverse-skills](https://github.com/microsoft/Dataverse-skills) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/microsoft/Dataverse-skills.svg) — Skill collection for AI coding agents, covering Dataverse MCP Server, its CLI, the Python SDK, and PAC CLI
 
 ## Security / Identity / Governance
 
-AI と業務データを安全に扱うための、認証、認可、脅威対策、ガバナンスのリソースです。
+Resources for authentication, authorization, threat protection, and governance to help you handle AI and business data securely.
 
-> Resources for authentication, authorization, threat protection, and governance.
+### Official Documentation
 
-### 公式ドキュメント / Official Documentation
-
-- [Azure Security](https://learn.microsoft.com/ja-jp/azure/security/) — Azure セキュリティの基礎
-- [Microsoft Entra](https://learn.microsoft.com/ja-jp/entra/) — ID、アクセス管理、認証
-- [Zero Trust](https://learn.microsoft.com/ja-jp/security/zero-trust/) — Zero Trust の設計原則
-- [Microsoft Defender for Cloud](https://learn.microsoft.com/ja-jp/azure/defender-for-cloud/) — クラウドセキュリティ態勢管理
-- [Microsoft Sentinel](https://learn.microsoft.com/ja-jp/azure/sentinel/) — SIEM とセキュリティ分析
-- [Azure Policy](https://learn.microsoft.com/ja-jp/azure/governance/policy/) — 組織のポリシーとコンプライアンス
-- [Microsoft Purview](https://learn.microsoft.com/ja-jp/purview/) — データガバナンスとコンプライアンス
-- [Azure Key Vault](https://learn.microsoft.com/ja-jp/azure/key-vault/) — シークレット、キー、証明書の管理
-- [Microsoft Cloud Security Benchmark](https://learn.microsoft.com/ja-jp/security/benchmark/azure/introduction) — Azure セキュリティ基準
+- [Azure Security](https://learn.microsoft.com/en-us/azure/security/) — Fundamentals of Azure security
+- [Microsoft Entra](https://learn.microsoft.com/en-us/entra/) — Identity, access management, and authentication
+- [Zero Trust](https://learn.microsoft.com/en-us/security/zero-trust/) — Zero Trust design principles
+- [Microsoft Defender for Cloud](https://learn.microsoft.com/en-us/azure/defender-for-cloud/) — Cloud security posture management
+- [Microsoft Sentinel](https://learn.microsoft.com/en-us/azure/sentinel/) — SIEM and security analytics
+- [Azure Policy](https://learn.microsoft.com/en-us/azure/governance/policy/) — Organizational policy and compliance
+- [Microsoft Purview](https://learn.microsoft.com/en-us/purview/) — Data governance and compliance
+- [Azure Key Vault](https://learn.microsoft.com/en-us/azure/key-vault/) — Managing secrets, keys, and certificates
+- [Microsoft Cloud Security Benchmark](https://learn.microsoft.com/en-us/security/benchmark/azure/introduction) — Azure security benchmarks
 
 ### GitHub / Tools
 
-- [entra-docs](https://github.com/MicrosoftDocs/entra-docs) ![](https://shvyac.github.io/b/MicrosoftDocs/entra-docs.svg) — Microsoft Entra ドキュメント
-- [Threat Modeling Tool](https://learn.microsoft.com/ja-jp/azure/security/develop/threat-modeling-tool) — 脅威モデリングツール
-- [azure-policy](https://github.com/Azure/azure-policy) ![](https://shvyac.github.io/b/Azure/azure-policy.svg) — Azure Policy のサンプル
-- [Microsoft-Defender-for-Cloud](https://github.com/Azure/Microsoft-Defender-for-Cloud) ![](https://shvyac.github.io/b/Azure/Microsoft-Defender-for-Cloud.svg) — Defender for Cloud のポリシー・ワークブック・自動化サンプル
+- [entra-docs](https://github.com/MicrosoftDocs/entra-docs) ![](https://shvyac.github.io/b/MicrosoftDocs/entra-docs.svg) — Microsoft Entra documentation
+- [Threat Modeling Tool](https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool) — Threat modeling tool
+- [azure-policy](https://github.com/Azure/azure-policy) ![](https://shvyac.github.io/b/Azure/azure-policy.svg) — Azure Policy samples
+- [Microsoft-Defender-for-Cloud](https://github.com/Azure/Microsoft-Defender-for-Cloud) ![](https://shvyac.github.io/b/Azure/Microsoft-Defender-for-Cloud.svg) — Policy, workbook, and automation samples for Defender for Cloud
 
 ## SDK / Samples / Tools
 
@@ -105,91 +97,85 @@ AI と業務データを安全に扱うための、認証、認可、脅威対�
 - [Azure SDK for JavaScript](https://github.com/Azure/azure-sdk-for-js) ![](https://shvyac.github.io/b/Azure/azure-sdk-for-js.svg) — JavaScript / TypeScript SDK
 - [Azure SDK for Java](https://github.com/Azure/azure-sdk-for-java) ![](https://shvyac.github.io/b/Azure/azure-sdk-for-java.svg) — Java SDK
 - [Azure SDK for Go](https://github.com/Azure/azure-sdk-for-go) ![](https://shvyac.github.io/b/Azure/azure-sdk-for-go.svg) — Go SDK
-- [Azure Quickstart Templates](https://github.com/Azure/azure-quickstart-templates) ![](https://shvyac.github.io/b/Azure/azure-quickstart-templates.svg) — ARM テンプレート
-- [Azure Verified Modules](https://github.com/Azure/Azure-Verified-Modules) ![](https://shvyac.github.io/b/Azure/Azure-Verified-Modules.svg) — Bicep / Terraform の公式 IaC モジュール
-- [Bicep](https://github.com/Azure/bicep) ![](https://shvyac.github.io/b/Azure/bicep.svg) — Azure リソースをコードで管理する IaC ツール
-- [Azure CLI](https://github.com/Azure/azure-cli) ![](https://shvyac.github.io/b/Azure/azure-cli.svg) — Azure コマンドラインツール
-- [Azure Functions Templates](https://github.com/Azure/azure-functions-templates) ![](https://shvyac.github.io/b/Azure/azure-functions-templates.svg) — サーバーレス関数テンプレート
-- [azure-dev (azd)](https://github.com/Azure/azure-dev) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/Azure/azure-dev.svg) — AI アプリのビルド・デプロイ・監視を扱う Azure Developer CLI(Foundry 向け azd ai 拡張を含む)
-- [azure-devops-mcp](https://github.com/microsoft/azure-devops-mcp) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/microsoft/azure-devops-mcp.svg) — Azure DevOps をエージェントから操作する公式 MCP サーバー
+- [Azure Quickstart Templates](https://github.com/Azure/azure-quickstart-templates) ![](https://shvyac.github.io/b/Azure/azure-quickstart-templates.svg) — ARM templates
+- [Azure Verified Modules](https://github.com/Azure/Azure-Verified-Modules) ![](https://shvyac.github.io/b/Azure/Azure-Verified-Modules.svg) — Official infrastructure as code (IaC) modules for Bicep and Terraform
+- [Bicep](https://github.com/Azure/bicep) ![](https://shvyac.github.io/b/Azure/bicep.svg) — Infrastructure as code tool for managing Azure resources as code
+- [Azure CLI](https://github.com/Azure/azure-cli) ![](https://shvyac.github.io/b/Azure/azure-cli.svg) — Azure command-line tool
+- [Azure Functions Templates](https://github.com/Azure/azure-functions-templates) ![](https://shvyac.github.io/b/Azure/azure-functions-templates.svg) — Serverless function templates
+- [azure-dev (azd)](https://github.com/Azure/azure-dev) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/Azure/azure-dev.svg) — Azure Developer CLI for building, deploying, and monitoring AI apps (includes the azd ai extension for Foundry)
+- [azure-devops-mcp](https://github.com/microsoft/azure-devops-mcp) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/microsoft/azure-devops-mcp.svg) — Official MCP server for working with Azure DevOps from agents
 
 ## Architecture / Cloud Adoption
 
-設計、移行、運用、コスト、信頼性を含むクラウド活用のリファレンスです。
+Reference material on using the cloud, covering architecture, migration, operations, cost, and reliability.
 
-> References for architecture, migration, operations, cost, and reliability.
+- [Azure Architecture Center](https://learn.microsoft.com/en-us/azure/architecture/) — Reference architectures and design guides
+- [Azure Well-Architected Framework](https://learn.microsoft.com/en-us/azure/well-architected/) — Reliability, security, and cost optimization
+- [Cloud Adoption Framework](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/) — Methodology for cloud adoption and governance
+- [Azure Design Patterns](https://learn.microsoft.com/en-us/azure/architecture/patterns/) — Cloud design patterns
+- [Landing Zone Implementation Options](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/implementation-options) — Implementing large-scale Azure environments with Bicep, Terraform, and AVM
+- [Azure Landing Zones](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/) — Secure Azure environments
 
-- [Azure Architecture Center](https://learn.microsoft.com/ja-jp/azure/architecture/) — リファレンスアーキテクチャと設計ガイド
-- [Azure Well-Architected Framework](https://learn.microsoft.com/ja-jp/azure/well-architected/) — 信頼性・セキュリティ・コスト最適化
-- [Cloud Adoption Framework](https://learn.microsoft.com/ja-jp/azure/cloud-adoption-framework/) — クラウド導入・統制の方法論
-- [Azure Design Patterns](https://learn.microsoft.com/ja-jp/azure/architecture/patterns/) — クラウド設計パターン
-- [Landing Zone 実装オプション](https://learn.microsoft.com/ja-jp/azure/cloud-adoption-framework/ready/landing-zone/implementation-options) — Bicep / Terraform / AVM による大規模 Azure 基盤の実装
-- [Azure Landing Zones](https://learn.microsoft.com/ja-jp/azure/cloud-adoption-framework/ready/landing-zone/) — セキュアな Azure 基盤
-
-## 学習リソース / Learning Resources
+## Learning Resources
 
 ### Microsoft Learn
 
-- [Microsoft Learn 日本語](https://learn.microsoft.com/ja-jp/) — Microsoft 製品の公式学習サイト
-- [Azure 学習パス](https://learn.microsoft.com/ja-jp/training/azure/) — Azure の体系的な学習
-- [Azure AI 学習](https://learn.microsoft.com/ja-jp/training/browse/?products=azure&terms=ai) — Azure AI の学習コンテンツ
-- [Dynamics 365 学習](https://learn.microsoft.com/ja-jp/training/browse/?products=dynamics) — Dynamics 365 の学習コンテンツ
-- [Security 学習](https://learn.microsoft.com/ja-jp/training/browse/?terms=security) — セキュリティ関連の学習
-- [Azure 認定資格](https://learn.microsoft.com/ja-jp/credentials/browse/?products=azure) — Azure 認定資格一覧
+- [Microsoft Learn](https://learn.microsoft.com/en-us/) — Official learning site for Microsoft products
+- [Azure Learning Paths](https://learn.microsoft.com/en-us/training/azure/) — Structured learning for Azure
+- [Azure AI Training](https://learn.microsoft.com/en-us/training/browse/?products=azure&terms=ai) — Learning content for Azure AI
+- [Dynamics 365 Training](https://learn.microsoft.com/en-us/training/browse/?products=dynamics) — Learning content for Dynamics 365
+- [Security Training](https://learn.microsoft.com/en-us/training/browse/?terms=security) — Security-related learning content
+- [Azure Certifications](https://learn.microsoft.com/en-us/credentials/browse/?products=azure) — List of Azure certifications
 
-### 日本語の学習観点 / Recommended Learning Path
+### Recommended Learning Path
 
-1. Azure の基本、ネットワーク、ストレージ、コンピューティングを学ぶ
-2. Microsoft Entra ID と最小権限のアクセス制御を理解する
-3. Azure AI / Azure OpenAI と RAG の基本を学ぶ
-4. Dataverse、Dynamics 365、Power Platform を理解する
-5. Defender、Sentinel、Policy、Purview で保護と監視を設計する
-6. Well-Architected Framework と Cloud Adoption Framework で本番設計を確認する
+1. Learn the basics of Azure, networking, storage, and computing
+2. Understand Microsoft Entra ID and least-privilege access control
+3. Learn the basics of Azure AI / Azure OpenAI and RAG
+4. Understand Dataverse, Dynamics 365, and Power Platform
+5. Design protection and monitoring with Defender, Sentinel, Policy, and Purview
+6. Review your production design against the Well-Architected Framework and the Cloud Adoption Framework
 
-## 日本語コミュニティ / Japanese Communities
+## Japanese Communities
 
-- [JAZUG（Japan Azure User Group）](https://jazug.connpass.com/) — 日本の Azure ユーザーグループ
-- [Microsoft Tech Community](https://techcommunity.microsoft.com/) — Microsoft 製品の技術記事とディスカッション
-- [Microsoft Security Blog](https://www.microsoft.com/security/blog/) — Microsoft セキュリティの最新情報
-- [Microsoft Reactor](https://developer.microsoft.com/ja-jp/reactor/) — 技術イベントと学習コンテンツ
-- [Dynamics 365 Community](https://community.dynamics.com/) — Dynamics 365 のコミュニティ
+- [JAZUG (Japan Azure User Group)](https://jazug.connpass.com/) — Japanese Azure user group (in Japanese)
+- [Microsoft Tech Community](https://techcommunity.microsoft.com/) — Technical articles and discussions about Microsoft products
+- [Microsoft Security Blog](https://www.microsoft.com/security/blog/) — Latest news on Microsoft security
+- [Microsoft Reactor](https://developer.microsoft.com/en-us/reactor/) — Technical events and learning content
+- [Dynamics 365 Community](https://community.dynamics.com/) — Dynamics 365 community
 
-## 実務チェックリスト / Production Checklist
+## Production Checklist
 
-本番環境へ展開する前に、次の観点を確認してください。
+Before deploying to production, check the following points.
 
-> Use this checklist before deploying an AI or business application to production.
-
-- [ ] Microsoft Entra ID を利用し、共有アカウントを避けている
-- [ ] ユーザー、アプリ、サービスの権限を最小権限にしている
-- [ ] シークレットやキーをコード、ログ、設定ファイルに直接保存していない
-- [ ] Key Vault などでシークレットを管理している
-- [ ] ネットワークアクセス、Private Endpoint、Firewall を検討している
-- [ ] Dataverse と AI データのアクセス範囲を定義している
-- [ ] 個人情報・機密情報の分類、保持、マスキングを設計している
-- [ ] プロンプトインジェクション、データ漏えい、出力検証を検討している
-- [ ] Azure Policy、Defender、監査ログ、アラートを設定している
-- [ ] コスト上限、レート制限、可用性、障害時の手順を定義している
-- [ ] IaC と CI/CD にセキュリティ検査を組み込んでいる
-- [ ] ドキュメント、データフロー、脅威モデルを更新している
+- [ ] Use Microsoft Entra ID and avoid shared accounts
+- [ ] Grant users, apps, and services only the minimum permissions they need
+- [ ] Do not store secrets or keys directly in code, logs, or configuration files
+- [ ] Manage secrets with Key Vault or a similar service
+- [ ] Consider network access, Private Endpoint, and Firewall requirements
+- [ ] Define who and what can access Dataverse and AI data
+- [ ] Design how personal and confidential information is classified, retained, and masked
+- [ ] Address prompt injection, data leakage, and output validation
+- [ ] Configure Azure Policy, Defender, audit logs, and alerts
+- [ ] Define cost limits, rate limits, availability requirements, and incident procedures
+- [ ] Integrate security checks into IaC and CI/CD
+- [ ] Keep documentation, data flows, and threat models up to date
 
 ## Contributing
 
-掲載したいリソースがあれば、次の条件を満たす Pull Request を歓迎します。
+If you have a resource to suggest, pull requests are welcome as long as the resource meets the following criteria.
 
-> Pull requests are welcome when proposed resources meet the following criteria.
+- Directly related to Microsoft Azure, Dynamics 365, Power Platform, Identity, or Security
+- An official or reliable primary source
+- Comes with a concise description and a working link
+- Does not duplicate an existing resource
+- Available in Japanese or English
 
-- Microsoft Azure、Dynamics 365、Power Platform、Identity、Security と直接関連している
-- 公式または信頼できる一次情報である
-- 説明が簡潔で、リンクが有効である
-- 同じ内容の重複掲載ではない
-- 日本語または英語で利用できる
-
-Issue や Pull Request では、追加理由と対象カテゴリを記載してください。
+In your issue or pull request, please explain why the resource should be added and specify the target category.
 
 ## License
 
-このリストの構成・編集物は [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/) とします（[LICENSE](LICENSE)）。リンク先の各リソースには、それぞれのライセンス・利用条件が適用されます。
+The structure and compilation of this list are dedicated to the public domain under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/) ([LICENSE](LICENSE)). Each linked resource is subject to its own license and terms of use.
 
 ## shvyac's awesome lists
 
