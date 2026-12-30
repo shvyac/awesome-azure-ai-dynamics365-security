@@ -36,7 +36,6 @@ Azure 上で AI、生成 AI、機械学習を活用するための公式情報�
 ### GitHub / サンプル
 
 - [Azure-Samples](https://github.com/Azure-Samples) — Azure の公式サンプル集
-- [azure-ai-docs](https://github.com/MicrosoftDocs/azure-ai-docs) ![](https://shvyac.github.io/b/MicrosoftDocs/azure-ai-docs.svg) — Azure AI ドキュメント
 - [azureml-examples](https://github.com/Azure/azureml-examples) ![](https://shvyac.github.io/b/Azure/azureml-examples.svg) — Azure Machine Learning サンプル
 - [foundry-samples](https://github.com/microsoft-foundry/foundry-samples) ![](https://shvyac.github.io/b/microsoft-foundry/foundry-samples.svg) — Microsoft Foundry サンプル
 - [Azure-Samples/openai](https://github.com/Azure-Samples/openai) ![](https://shvyac.github.io/b/Azure-Samples/openai.svg) — Azure OpenAI サンプル
@@ -60,11 +59,7 @@ Azure 上で AI、生成 AI、機械学習を活用するための公式情報�
 
 ### GitHub / サンプル
 
-- [dynamics-365-customer-engagement](https://github.com/MicrosoftDocs/dynamics-365-customer-engagement) ![](https://shvyac.github.io/b/MicrosoftDocs/dynamics-365-customer-engagement.svg) — Dynamics 365 Customer Engagement ドキュメント
-- [power-platform](https://github.com/MicrosoftDocs/power-platform) ![](https://shvyac.github.io/b/MicrosoftDocs/power-platform.svg) — Power Platform ドキュメント
 - [PowerPlatformConnectors](https://github.com/microsoft/PowerPlatformConnectors) ![](https://shvyac.github.io/b/microsoft/PowerPlatformConnectors.svg) — コネクタ定義とサンプル
-- [powerapps-docs](https://github.com/MicrosoftDocs/powerapps-docs) ![](https://shvyac.github.io/b/MicrosoftDocs/powerapps-docs.svg) — Power Apps ドキュメント
-- [powerautomate-docs](https://github.com/MicrosoftDocs/power-automate-docs) ![](https://shvyac.github.io/b/MicrosoftDocs/power-automate-docs.svg) — Power Automate ドキュメント
 - [Dataverse-skills](https://github.com/microsoft/Dataverse-skills) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/microsoft/Dataverse-skills.svg) — Dataverse MCP サーバー・CLI・Python SDK・PAC CLI をまとめた、AI コーディングエージェント向けスキル集
 
 ## セキュリティ / ID / ガバナンス

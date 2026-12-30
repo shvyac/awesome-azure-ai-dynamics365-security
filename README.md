@@ -36,7 +36,6 @@ Official resources for AI, generative AI, and machine learning on Azure.
 ### GitHub / Samples
 
 - [Azure-Samples](https://github.com/Azure-Samples) — Official collection of Azure samples
-- [azure-ai-docs](https://github.com/MicrosoftDocs/azure-ai-docs) ![](https://shvyac.github.io/b/MicrosoftDocs/azure-ai-docs.svg) — Azure AI documentation
 - [azureml-examples](https://github.com/Azure/azureml-examples) ![](https://shvyac.github.io/b/Azure/azureml-examples.svg) — Azure Machine Learning samples
 - [foundry-samples](https://github.com/microsoft-foundry/foundry-samples) ![](https://shvyac.github.io/b/microsoft-foundry/foundry-samples.svg) — Microsoft Foundry samples
 - [Azure-Samples/openai](https://github.com/Azure-Samples/openai) ![](https://shvyac.github.io/b/Azure-Samples/openai.svg) — Azure OpenAI samples
@@ -60,11 +59,7 @@ Resources for business applications, Dataverse, low-code development, and automa
 
 ### GitHub / Samples
 
-- [dynamics-365-customer-engagement](https://github.com/MicrosoftDocs/dynamics-365-customer-engagement) ![](https://shvyac.github.io/b/MicrosoftDocs/dynamics-365-customer-engagement.svg) — Dynamics 365 Customer Engagement documentation
-- [power-platform](https://github.com/MicrosoftDocs/power-platform) ![](https://shvyac.github.io/b/MicrosoftDocs/power-platform.svg) — Power Platform documentation
 - [PowerPlatformConnectors](https://github.com/microsoft/PowerPlatformConnectors) ![](https://shvyac.github.io/b/microsoft/PowerPlatformConnectors.svg) — Connector definitions and samples
-- [powerapps-docs](https://github.com/MicrosoftDocs/powerapps-docs) ![](https://shvyac.github.io/b/MicrosoftDocs/powerapps-docs.svg) — Power Apps documentation
-- [powerautomate-docs](https://github.com/MicrosoftDocs/power-automate-docs) ![](https://shvyac.github.io/b/MicrosoftDocs/power-automate-docs.svg) — Power Automate documentation
 - [Dataverse-skills](https://github.com/microsoft/Dataverse-skills) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/microsoft/Dataverse-skills.svg) — Skill collection for AI coding agents, covering Dataverse MCP Server, its CLI, the Python SDK, and PAC CLI
 
 ## Security / Identity / Governance
